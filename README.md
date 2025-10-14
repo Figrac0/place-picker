@@ -48,4 +48,3 @@ Users can save favorite places and manage them through a confirmation modal.
 - **Cleanup:** Every side effect (timers, intervals) is properly cleaned up using React’s lifecycle hooks.
 
 ---
-
