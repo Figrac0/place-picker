@@ -8,17 +8,17 @@ This project demonstrates the complete client–server flow with HTTP requests, 
 <h3 align="center">📸 Project Preview</h3>
 
 <p align="center">
-  <img src="./src/assets/1.png" alt="Preview 1" width="500"/><br/>
+  <img src="./src/assets/1.png" alt="Preview 1" width="850"/><br/>
   <em>Available places fetched from backend and sorted by distance</em>
 </p>
 
 <p align="center">
-  <img src="./src/assets/2.png" alt="Preview 2" width="500"/><br/>
+  <img src="./src/assets/2.png" alt="Preview 2" width="850"/><br/>
   <em>User favorites list stored on backend (file-based persistence)</em>
 </p>
 
 <p align="center">
-  <img src="./src/assets/3.png" alt="Preview 3" width="500"/><br/>
+  <img src="./src/assets/3.png" alt="Preview 3" width="850"/><br/>
   <em>Delete confirmation modal with auto-progress countdown</em>
 </p>
 
