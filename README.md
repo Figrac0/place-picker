@@ -52,30 +52,33 @@ This project demonstrates the complete client–server flow with HTTP requests, 
 ---
 
 ## 🧩 Architecture Overview
-/backend<br/>
-│<br/>
-├── app.js # Express server with REST API endpoints<br/>
-├── /data<br/>
-│ ├── places.json # Static list of all available destinations<br/>
-│ └── user-places.json # User’s saved (favorite) places<br/>
-│<br/>
-/frontend<br/>
-│<br/>
-├── src/<br/>
-│ ├── App.jsx<br/>
-│ ├── components/<br/>
-│ │ ├── Places.jsx<br/>
-│ │ ├── AvailablePlaces.jsx<br/>
-│ │ ├── Modal.jsx<br/>
-│ │ ├── DeleteConfirmation.jsx<br/>
-│ │ ├── ErrorPage.jsx<br/>
-│ │ └── ProgressBar.jsx<br/>
-│ ├── assets/<br/>
-│ │ └── (images)<br/>
-│ └── loc.js # Distance calculation & sorting logic<br/>
-│<br/>
-└── package.json<br/>
-<br/>
+<pre>
+📁 project-root
+├── backend/
+│   ├── app.js                 # Express server with REST API endpoints
+│   └── data/
+│       ├── places.json        # Static list of all available destinations
+│       └── user-places.json   # User’s saved (favorite) places
+│
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── components/
+│   │   │   ├── Places.jsx
+│   │   │   ├── AvailablePlaces.jsx
+│   │   │   ├── Modal.jsx
+│   │   │   ├── DeleteConfirmation.jsx
+│   │   │   ├── ErrorPage.jsx
+│   │   │   └── ProgressBar.jsx
+│   │   ├── assets/
+│   │   │   └── (images)
+│   │   └── loc.js             # Distance calculation & sorting logic
+│   │
+│   └── package.json
+│
+└── README.md
+</pre>
+
 
 ---
 
