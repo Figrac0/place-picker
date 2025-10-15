@@ -48,7 +48,7 @@ const {
   error,
   fetchedData: availablePlaces,
 } = useFetch(fetchSortedPlaces, []);
-
+```
 ---
 
 ### **⚙️ Core Hook Logic**
