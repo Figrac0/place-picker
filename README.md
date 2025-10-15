@@ -22,7 +22,7 @@ const {
   fetchedData: userPlaces,
   setFetchedData: setUserPlaces,
 } = useFetch(fetchUserPlaces, []);
-
+```
 ## 🧩 Integration Examples
 
 ### **App Component**
@@ -74,4 +74,4 @@ export function useFetch(FetchFn, initialValue) {
 
   return { isFetching, fetchedData, error, setFetchedData };
 }
-
+```
